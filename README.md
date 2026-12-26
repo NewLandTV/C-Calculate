@@ -6,6 +6,10 @@
 
 [![Development Note p.231](https://img.youtube.com/vi/dTWKVF_yypg/0.jpg)](https://www.youtube.com/watch?v=dTWKVF_yypg)
 
+# **Descriptions(설명)**
+
+C언어 및 Dev-C++ IDE를 사용하면서 C언어를 학습하는 과정에서 제작된 계산과 관련된 코드를 이 저장소에 올리고 있습니다.
+
 # **Links(링크)**
 
 * [JkhTV YouTube(장경혁tv)](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw)
